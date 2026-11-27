@@ -4,9 +4,7 @@
   </a>
 </p>
 
-Building [beyondhumane.com](https://beyondhumane.com), plus a few other projects.
-
-Software Engineer from Spain. Mostly backend, but happy to work across the stack and use whatever fits the job.
+Software Engineer from Spain. Mostly backend, but happy to work across the stack and use whatever fits the job. These days I split my time between private projects and open source.
 
 I've been messing with software since I was 14. I like backend systems, AI and data. I've also done frontend, and even electronics repair.
 
