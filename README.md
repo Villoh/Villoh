@@ -11,8 +11,7 @@ Software Engineer from Spain. Mostly backend, but happy to work across the stack
 <p align="center">
   <a href="https://mikelvillota.com">Visit me</a> ·
   <a href="https://mikelvillota.com/resume">Resume</a> ·
-  <a href="https://mikelvillota.com/contact">Contact</a> ·
-  <a href="https://mikelvillota.com/newsletter">Newsletter</a>
+  <a href="https://mikelvillota.com/contact">Contact</a>
 </p>
 
 <p align="center">
