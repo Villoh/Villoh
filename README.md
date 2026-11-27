@@ -1,14 +1,10 @@
 <p align="center">
   <a href="https://beyondhumane.com">
-    <img src="https://raw.githubusercontent.com/Villoh/Villoh/main/img/banner-dark.svg" alt="Mikel Villota" />
+    <img src="https://raw.githubusercontent.com/Villoh/Villoh/main/img/banner-chrome.svg" alt="Mikel Villota" />
   </a>
 </p>
 
 Software Engineer from Spain. Mostly backend, but happy to work across the stack and use whatever fits the job. These days I split my time between private projects and open source.
-
-I've been messing with software since I was 14. I like backend systems, AI and data. I've also done frontend, and even electronics repair.
-
-> Currently learning Rust, and discovering what artificial intelligence makes possible.
 
 ---
 
