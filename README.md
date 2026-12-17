@@ -4,7 +4,7 @@
   </a>
 </p>
 
-Software Engineer from Spain. Mostly backend, but happy to work across the stack and use whatever fits the job. These days I split my time between private projects and open source.
+Software Engineer from Spain. Mostly backend, but happy to work across the stack and use whatever fits the job. Outside work, I build developer tools and desktop apps, mostly open source, and contribute to other projects. I'm currently learning Rust and exploring how AI models run in production.
 
 ---
 
